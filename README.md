@@ -87,8 +87,8 @@ JoyVerse/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/RoshanMatthew2005/JoyVerse.git
-cd JoyVerse
+git clone https://github.com/bhuvan3012/JoyVerse-AI-Based-Emotion-System.git
+cd JoyVerse-AI-Based-Emotion-System
 ```
 
 ### 2️⃣ Setup Frontend
